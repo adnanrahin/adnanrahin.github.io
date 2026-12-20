@@ -36,8 +36,8 @@ startup:
 skills:
   - label: Programming Languages
     items: [Java, Scala, Python, C++, C, JavaScript, TypeScript]
-  - label: Databases
-    items: [Oracle PL/SQL, MySQL, SQL, HQL, PandaSQL, Microsoft SQL Server, PostgreSQL, Snowflake]
+  - label: Databases And Storage System
+    items: [Oracle PL/SQL, MySQL, SQL, HQL, PandaSQL, Microsoft SQL Server, PostgreSQL, Snowflake, Databricks Delta Table, HDFS, Amazon S3]
   - label: Big Data Engineering
     items: [Spark, PySpark, Data Warehouse, Delta Lake, Data Lake, Data Mart, Amazon EMR, Databricks]
   - label: Machine Learning
@@ -53,44 +53,57 @@ skills:
   - label: Others
     items: [Git, Maven, HTML, CSS, HDFS, JUnit, Mockito, HashiCorp Vault, Hadoop]
   - label: Cloud
-    items: [AWS, Amazon EMR, Amazon S3, Amazon EC2, Amazon Athena, EMR Notebooks, Amazon RDS, CloudFormation Stack, AWS VPC, Amazon DynamoDB, Amazon Aurora, Databricks, Amazon ECS Fargate, AWS Lambda]
+    items: [AWS, Amazon EMR, Amazon S3, Amazon EC2, Amazon Athena, EMR Notebooks, Amazon RDS, CloudFormation Stack, AWS VPC, Amazon DynamoDB, Amazon Aurora, Databricks, Amazon ECS Fargate, AWS Lambda, ECR]
   - label: Generative AI
-    items: [Amazon Bedrock, LangChain, OpenAI, Cursor, Anthropic, Ollama, LM Studio]
+    items: [Amazon Bedrock, LangChain, OpenAI, Cursor, Anthropic, Ollama, LM Studio, Unsloth AI]
 
 experience:
   - role: Senior Software Engineer
     company: Epsilon Data Management
     location: New York, New York
-    period: Jan 2023 - Present
+    period: Jan 2023 – Present
     highlights:
-      - Architected and migrated enterprise-scale Spark and PySpark workloads from legacy on-premises Hadoop to AWS Databricks with Delta Lake and Unity Catalog.
-      - Led decomposition of a monolithic data platform into independently deployable services and pipeline repositories.
-      - Defined organization-wide standards for Python packaging, CI/CD, Databricks deployments, artifact management, and infrastructure integration.
-      - Built enterprise CI/CD pipelines integrating Jenkins, Maven, Python packaging, Docker, Terraform, and Databricks with automated testing and environment promotion.
-      - Architected workflow orchestration using AWS MWAA, ECS Fargate, Docker, EFS, and Terraform for distributed data processing.
-      - Designed reusable IaC modules for AWS workflow orchestration, container orchestration, IAM, logging, networking, and storage.
-      - Engineered CloudFormation templates for secure VPC infrastructure - public/private subnets, NAT gateways, route tables, and VPC endpoints.
-      - Designed large-scale audience data processing and partner distribution pipelines with compliance filtering and audit tracking.
+      - Architected and migrated enterprise-scale Spark and PySpark workloads from legacy on-premises Hadoop infrastructure to modern AWS-based Databricks architecture using Delta Lake and Unity Catalog.
+      - Led the decomposition of a large monolithic data platform into independently deployable services and data pipeline repositories, enabling scalable development, streamlined deployments, and improved engineering ownership.
+      - Defined organization-wide engineering standards for Python packaging, CI/CD automation, Databricks deployment workflows, artifact management, and infrastructure integration.
+      - Built enterprise CI/CD pipelines integrating Jenkins, Maven, Python packaging, Docker, Terraform, and Databricks deployments with automated testing and environment promotion workflows.
+      - Implemented ETL processes to transform and load large datasets into an AWS S3 data lake, ensuring data consistency and accuracy. Optimized data storage and retrieval for efficient query performance.
+      - Architected scalable workflow orchestration solutions using AWS MWAA, ECS Fargate, Docker, EFS, and Terraform to support distributed data processing and containerized task execution.
+      - Developed custom orchestration operators enabling distributed execution of Python and shell-based workloads through containerized infrastructure with cloud-native storage and messaging integration.
+      - Designed reusable Infrastructure-as-Code modules for AWS services including workflow orchestration, container orchestration, IAM, logging, networking, and distributed storage integrations.
+      - Collaborating with cross-functional teams to understand business requirements, delivering robust data solutions that drive business impact and operational efficiency.
+      - Designed and implemented large-scale audience data processing and partner distribution pipelines with automated compliance filtering, audit tracking, and configurable delivery workflows.
+      - Engineered AWS CloudFormation templates to automate the deployment of a secure VPC infrastructure, including public/private subnets, NAT gateways, route tables, and VPC endpoints.
+      - Architected a secure cloud network topology with isolated public and private subnets, leveraging NAT gateways for outbound internet access in private subnets and an Internet Gateway for public resources.
+      - Improved developer productivity by building cross-platform tooling, automated environment setup workflows, and standardized deployment automation for distributed engineering teams.
 
   - role: Data Engineer
     company: Integral Ad Science
     location: New York, New York
-    period: Jan 2022 - Jan 2023
+    period: Jan 2022 – Jan 2023
     highlights:
-      - Migrated Pig and Hive data aggregation logic to Spark, optimizing runtime and reducing AWS EMR costs.
-      - Worked with Solutions Architect and Ops to migrate on-prem data pipelines to AWS-based solutions.
-      - Developed REST APIs using Java and Spring Boot to load scoring data to Snowflake for BI and analytics teams.
-      - Utilized Airflow to automate end-to-end ETL - spin up EMR, load from S3, deploy artifacts, submit Spark jobs, and shut down clusters.
+      - Controlling the flow of data through Services and between different Databases, Data Streams, Data Lakes and Warehouses.
+      - Worked closely with Stakeholders and Data Scientists to reliably capture, process and scale the torrents of data from Data Lakes to Data Mart.
+      - Migrated PIG and HIVE based data aggregation, join and score logic to Spark to optimize the runtime and save AWS EMR costs.
+      - Worked with Solutions Architect and OPS team to migrate all the On-Prem data-pipeline to AWS based solutions.
+      - Utilized Scala, Spark, Java, AWS SDK to extract the data from desperate sources and load the reshaped data to Data Warehouse.
+      - Developed REST APIs Using Java, Spring Boot to load scoring data to snowflake for Data Analytics and BI teams to access.
+      - Utilize Airflow to automate the E2E ETL pipeline jobs including Spin up EMR Cluster, Load Data from S3, deploy artifact, submit the Spark job, load the scoring data to S3, and shutdown the EMR Cluster.
 
   - role: Software Engineer I
     company: Epsilon Data Management
     location: Westminster, Colorado
-    period: Oct 2020 - Jan 2022
+    period: Oct 2020 – Jan 2022
     highlights:
-      - Built a generic Spark ETL framework using RDD APIs, eliminating manual steps from the ETL process.
-      - Improved deployment using Ansible, Jenkins, and CI/CD; migrated J2EE backend to Spring Boot and Hibernate.
-      - Designed REST APIs with Spring Boot and Angular; created AWS S3 management APIs with Java and AWS SDK.
-      - Designed file retention policy algorithm for HDFS using Spark and Scala; re-engineered production installs with Docker and Ansible.
+      - Use enormous Transactional and Behavioral data to create a Data Pipeline that eliminates numerous manual strides from the ETL process.
+      - Using Spark Low Level API, such as RDD to implement a Robust Generic ETL Framework, Enhancing, and Optimizing the Production Code.
+      - Improve deployment process using Automation tools like Ansible, Jenkins and Exposure with CI/CD Process.
+      - Designing and building Rest APIs, web components using Spring Boot, Spring, Hibernate, Angular.
+      - Utilized Java, Spring-Boot, Multi-Threading, AWS SDK, to create REST API to manage AWS S3 Buckets.
+      - Improved, enhanced, and transformed old J2EE based backend to Spring-Boot, Hibernate based Application, using MVC designed pattern.
+      - Designed an algorithm for file retention policy to automate the file deletion process for HDFS Cluster using SPARK, HDFS, SCALA.
+      - Re-engineered the production installation process using Docker test-db container and Ansible.
+      - Worked in Multi-Threaded Java Application to automate the process of moving large files from one source to multiple sources.
 
   - role: Software Developer Intern
     company: Clear SkAI (Platinum HRM)
